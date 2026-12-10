@@ -6,7 +6,7 @@
 
 An end-to-end software and hardware solution for optimizing elevator allocation in multi-story buildings. This project implements a **Constrained Multi-Objective Optimization** algorithm (**SmartDD**) to minimize passenger wait times while ensuring fairness (preventing starvation), compared against a standard First-Come-First-Served (**FCFS**) baseline. The system features a custom Discrete-Event Simulation (DES) engine, a custom 3D Isometric GUI (Elevator Race), a 127-test automated suite, and physical hardware integration on an **ESP32** microcontroller via WiFi/BLE.
 
-> **New to the project? Start here:** View the 3-slide visual overview (no programming background required) at **[`V_F/SmartDD_Presentation.pptx`](V_F/SmartDD_Presentation.pptx)** to see what the system solves, how it works, and what you will find inside each folder.
+> **New to the project? Start here:** View the 3-slide visual overview (no programming background required) at **[`V_F/SmartDD_Presentation.pptx`](V_F/SmartDD_Presentation.pdf)** to see what the system solves, how it works, and what you will find inside each folder.
 
 ---
 
