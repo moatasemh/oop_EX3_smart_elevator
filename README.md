@@ -133,6 +133,6 @@ The system supports real-time offloading to an `ESP32-S3` microcontroller.
 
 <video src="V_F/videos/ESP_proof.mp4" controls width="100%"></video>
 
-2. **PC Simulator & Serial Telemetry Screen Recording ([`V_F/videos/RSP_screen_record.mp4`](V_F/videos/ESP_screen_record.mp4)):** Full screen capture showing the PyCharm CLI execution, Arduino Serial Monitor microsecond logs (`/allocate`), and the synchronized 3D Elevator Race GUI.
+2. **PC Simulator & Serial Telemetry Screen Recording ([`V_F/videos/ESP_screen_record.mp4`](V_F/videos/ESP_screen_record.mp4)):** Full screen capture showing the PyCharm CLI execution, Arduino Serial Monitor microsecond logs (`/allocate`), and the synchronized 3D Elevator Race GUI.
 
 <video src="V_F/videos/RSP_screen_record.mp4" controls width="100%"></video>
