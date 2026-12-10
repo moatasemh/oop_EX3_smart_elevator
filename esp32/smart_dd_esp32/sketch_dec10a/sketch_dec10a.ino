@@ -9,7 +9,7 @@
 
 /* ==================== Wi-Fi Configuration ==================== */
 const char* WIFI_SSID = "Moatasem_Hotspot";
-const char* WIFI_PASS = "inter your password";
+const char* WIFI_PASS = "enter your password";
 
 /* ==================== Static Embedded Limits ==================== */
 #define MAX_ELEVATORS   8
